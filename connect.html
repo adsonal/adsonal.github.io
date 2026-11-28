@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Connecting…</title>
+<style>body{font:20px system-ui,sans-serif;padding:40px;color:#2b2140;background:#fffaf0}</style>
+</head>
+<body>
+<p id="msg">Connecting to Video Studio on this computer…</p>
+<script>
+// Meta only accepts internet (https) return addresses, so it sends the browser here first; this page passes the
+// one-time sign-in code straight on to the Studio page running on this computer (localhost). Nothing is stored here.
+(function () {
+  var q = new URLSearchParams(location.search), state = q.get('state') || '';
+  var kind = state.indexOf('fb.') === 0 ? 'facebook' : 'instagram';
+  if (!q.get('code') && !q.get('error')) { document.getElementById('msg').textContent = 'Nothing to connect.'; return; }
+  location.replace('https://localhost/videostudio/api/' + kind + '/callback' + location.search);
+})();
+</script>
+</body>
+</html>
