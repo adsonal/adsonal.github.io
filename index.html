@@ -4,34 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mukkuverse Kids Learning</title>
-<meta name="description" content="Mukku & Friends: animated dance songs and fun stories for little ones.">
+<meta name="description" content="Mukku & Friends: dance songs and fun stories for little ones. Watch every video.">
+<meta property="og:title" content="Mukkuverse Kids Learning">
+<meta property="og:description" content="Mukku & Friends: dance songs and fun stories for little ones.">
+<meta property="og:image" content="https://adsonal.github.io/mukku.jpg">
 <style>
- :root{--bg:#fffaf0;--ink:#2b2140;--muted:#6b6280;--accent:#ff7a1a;--card:#fff;--line:#f0e3cc}
- @media (prefers-color-scheme:dark){:root{--bg:#1b1726;--ink:#f3eefc;--muted:#b3a9c9;--accent:#ff9a4a;--card:#251f33;--line:#3a3150}}
- *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
- main{max-width:760px;margin:0 auto;padding:40px 16px}
- h1{font-size:40px;line-height:1.15;margin:0 0 8px}h1 span{color:var(--accent)}
- .lead{color:var(--muted);font-size:20px;margin:0 0 28px}
- .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
- a{color:var(--accent);font-weight:600}ul{padding-left:20px}footer{color:var(--muted);font-size:15px;margin-top:36px}
+ :root{--bg:#fff6e8;--ink:#2b2140;--muted:#6b6280;--accent:#ff7a1a;--card:#ffffff;--line:#f3dfbf;--btn:#ff7a1a;--btnink:#fff}
+ @media (prefers-color-scheme:dark){:root{--bg:#1b1726;--ink:#f3eefc;--muted:#b3a9c9;--accent:#ff9a4a;--card:#251f33;--line:#3a3150;--btn:#ff8a33;--btnink:#1b1726}}
+ *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+ main{max-width:520px;margin:0 auto;padding:32px 16px 48px;text-align:center}
+ .face{width:132px;height:132px;border-radius:50%;object-fit:cover;border:5px solid var(--accent);box-shadow:0 8px 24px rgba(255,122,26,.25)}
+ h1{font-size:30px;line-height:1.15;margin:14px 0 6px}h1 span{color:var(--accent)}
+ .lead{color:var(--muted);margin:0 0 22px}
+ a.btn{display:flex;align-items:center;gap:12px;justify-content:center;background:var(--card);color:var(--ink);text-decoration:none;
+  border:2px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0;font-weight:700;transition:transform .1s}
+ a.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+ a.btn.main{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+ .em{font-size:22px}
+ h2{font-size:16px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:28px 0 4px}
+ footer{color:var(--muted);font-size:14px;margin-top:32px}footer a{color:var(--muted)}
 </style>
 </head>
 <body>
 <main>
+ <img class="face" src="mukku.jpg" alt="Mukku, a laughing cartoon girl">
  <h1>Mukkuverse <span>Kids Learning</span></h1>
- <p class="lead">Mukku &amp; Friends: joyful animated dance songs, sing-alongs and short stories for little ones, with Mukku, Santra the orange cat and Sheru the tiger.</p>
+ <p class="lead">Mukku &amp; Friends: dance songs and fun stories for little ones, with Santra the cat and Sheru the tiger. A new video every week!</p>
 
- <div class="card">
-  <h2>Watch</h2>
-  <ul>
-   <li>YouTube: <a href="https://www.youtube.com/@adishreeoriginal">youtube.com/@adishreeoriginal</a></li>
-   <li>Instagram: <a href="https://www.instagram.com/adishree.entertainment/">@adishree.entertainment</a></li>
-  </ul>
- </div>
+ <a class="btn main" href="https://www.youtube.com/channel/UCFciL5cF-0KcRRlXR3CJQTw?sub_confirmation=1"><span class="em">🔔</span> Subscribe on YouTube</a>
+ <a class="btn" href="https://www.youtube.com/channel/UCFciL5cF-0KcRRlXR3CJQTw/shorts"><span class="em">📺</span> Watch all Mukku Shorts</a>
 
- <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a></p>
+ <h2>Series</h2>
+ <a class="btn" href="https://www.youtube.com/playlist?list=PLVkXBAknouBU"><span class="em">💃</span> Dance &amp; Sing-Along</a>
+ <a class="btn" href="https://www.youtube.com/playlist?list=PLBpbeGiNHqik"><span class="em">🚀</span> Space Masti stories</a>
 
- <footer>© 2026 Mukkuverse Kids Learning. Animated cartoons made with AI tools.</footer>
+ <h2>Follow Mukku</h2>
+ <a class="btn" href="https://www.instagram.com/adishree.entertainment/"><span class="em">📸</span> Instagram</a>
+ <a class="btn" href="https://www.facebook.com/1401201873086836"><span class="em">📘</span> Facebook</a>
+
+ <footer>Animated cartoons made with AI tools · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></footer>
 </main>
 </body>
 </html>
